@@ -15,4 +15,4 @@ What I am learning:
 - C++
 - Game development (SDL, OpenGL, etc.)
 
-<sub>I lied about my time zone on my GitHub profile because I'm embarrased of my sleep schedule.</sub>
+<sub>I make minor changes to my GitHub repos to make my contributions graph greener.</sub>
